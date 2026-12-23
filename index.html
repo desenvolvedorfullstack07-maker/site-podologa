@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pé &amp; Unha — Podologia | Site demonstrativo</title>
+<meta name="description" content="Site demonstrativo de podologia: unha encravada, calosidade, reflexologia e cuidado dos pés. Agendamento pelo WhatsApp.">
+<style>
+:root{--rose:#b76e79;--rose2:#8e4a56;--blush:#f7e8e6;--cream:#fffaf7;--sage:#7d9b8a;--gold:#c9a24b;--ink:#33272a;--muted:#7a686d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.55}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.demo{background:var(--ink);color:#fff;text-align:center;font-family:Arial,sans-serif;font-size:13px;padding:8px}
+header{position:sticky;top:0;background:rgba(255,250,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid #eed9d5;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
+.logo{font-size:28px;font-weight:bold;color:var(--rose2)} .logo span{color:var(--gold)}
+.menu{display:flex;gap:22px;font-family:Arial,sans-serif;font-size:15px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--rose),var(--rose2));color:#fff;padding:14px 26px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(142,74,86,.25)}
+.btn.alt{background:#25d366}
+.hero{padding:72px 0 56px;background:radial-gradient(circle at 85% 15%,#f3d7d2,transparent 38%),linear-gradient(160deg,var(--blush),var(--cream) 65%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--sage);font-weight:bold;font-size:13px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.05;margin:14px 0}
+h1 em{color:var(--rose2)}
+.lead{font-size:20px;color:var(--muted);max-width:560px;margin-bottom:28px}
+.hero-card{background:#fff;border-radius:28px;padding:34px;box-shadow:0 24px 60px rgba(51,39,42,.12);text-align:center}
+.foot{font-size:110px;line-height:1}
+.hero-card h3{font-size:26px;margin:12px 0 6px}.hero-card p{color:var(--muted)}
+section{padding:64px 0}
+h2{font-size:clamp(30px,4vw,44px);text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 36px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #f0ddd9;border-radius:22px;padding:28px;box-shadow:0 12px 30px rgba(51,39,42,.06)}
+.card .ico{font-size:44px}.card h3{font-size:23px;margin:12px 0 8px}.card p{color:var(--muted)}
+.card button{margin-top:18px;background:none;border:0;color:var(--rose2);font-weight:bold;font-family:Arial,sans-serif;cursor:pointer;font-size:15px}
+.steps{background:var(--blush)}
+.step{text-align:center}.step b{display:inline-flex;width:52px;height:52px;border-radius:50%;background:var(--rose2);color:#fff;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:#fff;border-radius:24px;padding:30px;box-shadow:0 18px 44px rgba(51,39,42,.1);display:grid;gap:14px}
+label{font-family:Arial,sans-serif;font-size:14px;font-weight:bold}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #e3cbc6;border-radius:12px;font-size:16px;font-family:Arial,sans-serif;margin-top:6px}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted)}
+.faq details{background:#fff;border:1px solid #f0ddd9;border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:bold;cursor:pointer;font-size:18px}.faq p{color:var(--muted);margin-top:8px}
+footer{background:var(--ink);color:#f3e4e0;padding:44px 0;text-align:center}
+.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;border-radius:999px;padding:15px 22px;font-family:Arial,sans-serif;font-weight:bold;box-shadow:0 14px 30px rgba(0,0,0,.25);z-index:20}
+@media(max-width:820px){.hero-grid,.book{grid-template-columns:1fr}.menu{display:none}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="demo">SITE DEMONSTRATIVO — nome, serviços e WhatsApp de exemplo. Troque pelos dados reais da podóloga.</div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#">Pé <span>&amp;</span> Unha</a>
+<div class="menu"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#agendar">Agendar</a><a href="#duvidas">Dúvidas</a></div>
+<a class="btn" href="#agendar">Agendar horário</a>
+</nav></div></header>
+
+<main>
+<div class="hero"><div class="wrap"><div class="hero-grid">
+<div>
+<p class="eyebrow">Podologia • Cuidado dos pés</p>
+<h1>Seus pés merecem <em>cuidado profissional</em></h1>
+<p class="lead">Atendimento de podologia com atenção à unha, à pele e ao conforto ao caminhar. Escolha o serviço e agende pelo WhatsApp em poucos toques.</p>
+<a class="btn alt" href="#agendar">Agendar pelo WhatsApp</a>
+<a class="btn" href="#servicos" style="margin-left:8px">Ver serviços</a>
+<p class="note" style="margin-top:16px">Atendimento demonstrativo — valores e horários a confirmar no agendamento.</p>
+</div>
+<div class="hero-card"><div class="foot">🦶</div><h3>Unha encravada incomodando?</h3><p>Não espere piorar. Agende uma avaliação e receba orientação sobre o cuidado indicado para o seu caso.</p></div>
+</div></div></div>
+
+<section id="servicos"><div class="wrap">
+<h2>Serviços</h2>
+<p class="sub">Cuidado completo para pés e unhas, com higiene, técnica e acolhimento.</p>
+<div class="grid">
+<article class="card"><div class="ico">🦶</div><h3>Podologia completa</h3><p>Avaliação dos pés, corte técnico das unhas, cuidado com a pele e orientação de manutenção em casa.</p><button onclick="escolher('Podologia completa')">Agendar este serviço →</button></article>
+<article class="card"><div class="ico">🩹</div><h3>Unha encravada</h3><p>Cuidado e alívio do desconforto da unha encravada, com avaliação do caso e orientação de retorno quando necessário.</p><button onclick="escolher('Unha encravada')">Agendar este serviço →</button></article>
+<article class="card"><div class="ico">✨</div><h3>Calosidade</h3><p>Remoção cuidadosa de calos e calosidades, lixamento e hidratação para pés mais macios e confortáveis.</p><button onclick="escolher('Calosidade')">Agendar este serviço →</button></article>
+<article class="card"><div class="ico">🌿</div><h3>Reflexologia</h3><p>Massagem relaxante nos pontos reflexos dos pés para aliviar a tensão do dia a dia e promover bem-estar.</p><button onclick="escolher('Reflexologia')">Agendar este serviço →</button></article>
+</div>
+</div></section>
+
+<section id="como" class="steps"><div class="wrap">
+<h2>Como funciona</h2>
+<p class="sub">Simples, direto e sem complicação.</p>
+<div class="grid">
+<div class="card step"><b>1</b><h3>Escolha o serviço</h3><p>Podologia, unha encravada, calosidade ou reflexologia.</p></div>
+<div class="card step"><b>2</b><h3>Envie pelo WhatsApp</h3><p>Preencha nome, dia e horário preferido. A mensagem já vai pronta.</p></div>
+<div class="card step"><b>3</b><h3>Confirme o horário</h3><p>Você recebe a confirmação e as orientações para o atendimento.</p></div>
+</div>
+</div></section>
+
+<section id="agendar"><div class="wrap"><div class="book">
+<div>
+<h2 style="text-align:left">Agende seu horário</h2>
+<p class="lead">Preencha ao lado e toque no botão: abre o WhatsApp com a mensagem pronta para enviar.</p>
+<p class="note"><strong>WhatsApp demonstrativo:</strong> (24) 99924-1413 — número de exemplo do Francis da Silva, a trocar pelo número real da podóloga antes de publicar.</p>
+<p class="note" style="margin-top:12px">Este site é uma demonstração e não substitui avaliação médica. Em caso de dor intensa, infecção, diabetes ou feridas, procure também orientação de um profissional de saúde.</p>
+</div>
+<form id="formAgendamento">
+<div><label>Seu nome<input id="nome" required placeholder="Ex.: Maria Silva"></label></div>
+<div><label>Serviço<select id="servico"><option>Podologia completa</option><option>Unha encravada</option><option>Calosidade</option><option>Reflexologia</option></select></label></div>
+<div><label>Dia preferido<input id="dia" type="date"></label></div>
+<div><label>Horário preferido<select id="hora"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label></div>
+<div><label>Observação<textarea id="obs" rows="3" placeholder="Ex.: unha do dedão incomodando"></textarea></label></div>
+<button class="btn alt" type="submit">Enviar agendamento no WhatsApp</button>
+<p class="note">Ao enviar, você só confirma o pedido de horário. Nenhum pagamento é feito neste site.</p>
+</form>
+</div></div></section>
+
+<section id="duvidas" class="faq"><div class="wrap">
+<h2>Dúvidas frequentes</h2>
+<p class="sub">Respostas rápidas antes de agendar.</p>
+<details><summary>Preciso agendar antes?</summary><p>Sim, o atendimento é com horário marcado para garantir tempo e cuidado para cada cliente. Agende pelo WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são informados na confirmação do agendamento, conforme o serviço escolhido. Este site demonstrativo não exibe preços.</p></details>
+<details><summary>Unha encravada tem solução?</summary><p>Cada caso é avaliado individualmente. O atendimento busca aliviar o desconforto e orientar os cuidados seguintes, sem promessa de resultado.</p></details>
+<details><summary>Onde fica o atendimento?</summary><p>Endereço demonstrativo a definir. Troque este texto pelo endereço real antes de publicar o site.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><strong>Pé &amp; Unha — Podologia</strong> • Site demonstrativo</p>
+<p class="note" style="color:#d8c2bd;margin-top:8px">Criado por Francis da Silva • Volta Redonda/RJ</p>
+</div></footer>
+
+<a class="float" href="#agendar">💬 Agendar</a>
+<script>
+// WhatsApp demonstrativo (Francis da Silva) — trocar pelo número real da podóloga.
+const WHATSAPP = '5524999241413';
+function escolher(servico){
+  document.getElementById('servico').value = servico;
+  document.getElementById('agendar').scrollIntoView({behavior:'smooth'});
+  document.getElementById('nome').focus();
+}
+document.getElementById('formAgendamento').addEventListener('submit', function(e){
+  e.preventDefault();
+  const nome = document.getElementById('nome').value.trim();
+  const servico = document.getElementById('servico').value;
+  const dia = document.getElementById('dia').value;
+  const hora = document.getElementById('hora').value;
+  const obs = document.getElementById('obs').value.trim();
+  let msg = 'Olá! Sou ' + nome + ' e quero agendar: ' + servico + '.';
+  if(dia) msg += ' Dia preferido: ' + dia.split('-').reverse().join('/') + ' (' + hora.toLowerCase() + ').';
+  else msg += ' Prefiro o período da ' + hora.toLowerCase() + '.';
+  if(obs) msg += ' Observação: ' + obs;
+  window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>
