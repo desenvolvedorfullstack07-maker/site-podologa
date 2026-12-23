@@ -36,11 +36,22 @@ h1 em{color:var(--rose2);font-style:italic}
 h1 .gold{color:var(--gold2)}
 .lead{font-size:18px;color:var(--muted);max-width:560px;margin-bottom:34px;font-weight:400}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
-.hero-card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(201,162,75,.45);border-radius:8px;padding:44px 36px;text-align:center;box-shadow:0 34px 80px rgba(0,0,0,.55);animation:float 6s ease-in-out infinite}
+.hero-card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(201,162,75,.45);border-radius:8px;padding:18px;text-align:center;box-shadow:0 34px 80px rgba(0,0,0,.55);animation:float 6s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.hero-card .foot{font-size:96px;line-height:1;filter:drop-shadow(0 16px 26px rgba(183,110,121,.5))}
-.hero-card h3{font-family:'Cormorant Garamond',serif;font-size:32px;margin:16px 0 8px;color:var(--gold2)}
-.hero-card p{color:var(--muted);font-size:15px}
+.hero-photo{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:6px;border:1px solid rgba(201,162,75,.5);display:block}
+.hero-card h3{font-family:'Cormorant Garamond',serif;font-size:32px;margin:18px 0 8px;color:var(--gold2)}
+.hero-card p{color:var(--muted);font-size:15px;padding:0 14px 14px}
+.gallery{background:linear-gradient(180deg,#0d0a0b,#171114 55%,#0d0a0b);border-top:1px solid rgba(201,162,75,.25)}
+.gallery-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:22px;align-items:stretch}
+.gallery-main,.gallery-side{position:relative;overflow:hidden;border-radius:8px;border:1px solid rgba(201,162,75,.45);box-shadow:0 30px 70px rgba(0,0,0,.55);min-height:340px}
+.gallery-main img,.gallery-side img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+.gallery-main img{object-position:center}
+.gallery-side img{object-position:68% 72%;transform:scale(1.65)}
+.gallery-main:hover img{transform:scale(1.04)}
+.gallery-side:hover img{transform:scale(1.78)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 26px 22px;background:linear-gradient(transparent,rgba(8,6,7,.92));font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold2);z-index:2}
+.gallery figcaption small{display:block;font-family:'Montserrat',sans-serif;font-size:13px;letter-spacing:1px;color:var(--cream);opacity:.88;margin-top:4px}
+@media(max-width:860px){.gallery-grid{grid-template-columns:1fr}.gallery-main,.gallery-side{min-height:300px}}
 .divider{width:74px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:20px auto}
 section{padding:92px 0}
 h2{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5vw,56px);font-weight:600;text-align:center}
@@ -80,7 +91,7 @@ footer .logo{font-size:36px}
 <div class="demo">Site demonstrativo — nome, serviços e WhatsApp de exemplo</div>
 <header><div class="wrap"><nav>
 <a class="logo" href="#">Pé <span>&amp;</span> Unha<small>Podologia Premium</small></a>
-<div class="menu"><a href="#servicos">Serviços</a><a href="#como">Experiência</a><a href="#agendar">Agendar</a><a href="#duvidas">Dúvidas</a></div>
+<div class="menu"><a href="#servicos">Serviços</a><a href="#galeria">Unhas feitas</a><a href="#como">Experiência</a><a href="#agendar">Agendar</a><a href="#duvidas">Dúvidas</a></div>
 <a class="btn" href="#agendar">Agendar</a>
 </nav></div></header>
 
@@ -93,7 +104,7 @@ footer .logo{font-size:36px}
 <div class="hero-cta"><a class="btn" href="#agendar">Agendar pelo WhatsApp</a><a class="btn ghost" href="#servicos">Ver serviços</a></div>
 <p class="note" style="margin-top:20px">Atendimento demonstrativo — valores e horários a confirmar no agendamento.</p>
 </div>
-<div class="hero-card"><div class="foot">🦶</div><div class="divider"></div><h3>Unha encravada incomodando?</h3><p>Não espere piorar. Agende uma avaliação e receba orientação sobre o cuidado indicado para o seu caso.</p></div>
+<figure class="hero-card"><img class="hero-photo" src="assets/unhas-feitas.webp" alt="Pés femininos bem cuidados com unhas feitas em ambiente premium de podologia" width="1024" height="1024" fetchpriority="high"><h3>Unhas feitas, pés renovados</h3><p>Acabamento delicado, higiene impecável e aquele cuidado que aparece em cada detalhe.</p></figure>
 </div></div></div>
 
 <section id="servicos"><div class="wrap">
@@ -105,6 +116,16 @@ footer .logo{font-size:36px}
 <article class="card reveal"><div class="ico">✨</div><h3>Calosidade</h3><p>Remoção cuidadosa de calos e calosidades, lixamento e hidratação para pés mais macios e confortáveis.</p><button onclick="escolher('Calosidade')">Agendar este serviço →</button></article>
 <article class="card reveal"><div class="ico">🌿</div><h3>Reflexologia</h3><p>Massagem relaxante nos pontos reflexos dos pés para aliviar a tensão do dia a dia e promover bem-estar.</p><button onclick="escolher('Reflexologia')">Agendar este serviço →</button></article>
 </div>
+</div></section>
+
+<section id="galeria" class="gallery"><div class="wrap">
+<h2 class="reveal">Unhas <em>feitas</em></h2>
+<p class="sub reveal">Resultado que se vê: unhas alinhadas, acabamento limpo e pés prontos para qualquer ocasião.</p>
+<div class="gallery-grid">
+<figure class="gallery-main reveal"><img src="assets/unhas-feitas.webp" alt="Pés com unhas feitas após cuidado premium de podologia" width="1024" height="1024" loading="lazy"><figcaption>Acabamento premium<small>Cuidado completo, do preparo ao toque final.</small></figcaption></figure>
+<figure class="gallery-side reveal"><img src="assets/unhas-feitas.webp" alt="Detalhe das unhas dos pés feitas com esmalte nude" width="1024" height="1024" loading="lazy"><figcaption>Detalhe que encanta<small>Unhas naturais, limpas e bem cuidadas.</small></figcaption></figure>
+</div>
+<p style="text-align:center;margin-top:36px"><a class="btn" href="#agendar">Quero minhas unhas assim</a></p>
 </div></section>
 
 <section id="como" class="steps"><div class="wrap">
